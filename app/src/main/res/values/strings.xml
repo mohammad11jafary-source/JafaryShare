@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جعفری شریت</string>
+    <string name="send_mode">ارسال فایل</string>
+    <string name="receive_mode">دریافت فایل</string>
+    <string name="select_file">انتخاب فایل</string>
+    <string name="waiting_for_connection">در انتظار اتصال…</string>
+    <string name="connected">متصل شد!</string>
+    <string name="sending">در حال ارسال…</string>
+    <string name="receiving">در حال دریافت…</string>
+    <string name="completed">انتقال موفق!</string>
+    <string name="error">خطا در انتقال</string>
+    <string name="ip_address">آدرس IP: %s</string>
+    <string name="port">پورت: %d</string>
+    <string name="connect">اتصال</string>
+    <string name="enter_ip">آدرس IP گوشی دیگر را وارد کنید</string>
+    <string name="cancel">لغو</string>
+    <string name="file_saved">فایل ذخیره شد: %s</string>
+</resources>
